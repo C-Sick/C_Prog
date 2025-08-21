@@ -1,0 +1,87 @@
+error on line x expected '=' "," ...some shit like this usuallly means your missing a ";" in the preceding lines 
+warning "implicit" declaration of ---> $[FUNCTION.()] meanss you  are impliciting declaring something and absolutely C is not happy about it hence to fix check:- 
+-------->  **** [stdlib.h]****
+	 /*  you are probably mission it */
+or if using your own unstd library make sure you have included it as we 
+-------->  **** [unstdlib.h]****
+
+
+
+[08/12/2025 22:53]
+Well today we download Ubuntu on my IMac running Monterey (very old)
+Made a partition and booted Ubuntu 
+Made a VMware using Qemu+kvm and Installed Arch on the Virtual Machine
+ 
+						[PROBLEMS] 
+				=======================================
+As I booted the sytem I ran it couple of problems
+
+[08/12/2025 PROBLEM 1#]  Pacman -S sudo 
+
+kept failing unable to resolve mirrors 
+
+I narrowed it down to a:
+
+       				*** ***[SOLUTION 1#]*** ***
+
+resolv.conf <----FILE--------------------------------------------------------------------------------
+
+that was a symbolic file and was not working correctly so I 
+
+rm  /etc/resolv.conf
+
+THEN 
+
+echo "nameserver 8.8.8.8" > /etc/resolv.conf
+
+and 
+
+cat /etc/resolv.conf
+OUTPUT: nameserver 8.8.8.8
+                              *** ***[END SOLUTION 1#]*** ***
+
+  [MISC ACTIONS]
+  network ctl status [name from ip link]
+  /etc/systemd/network/20-wired.network
+  -----> TYPED IN 20.wired.network the following verbatim :-
+  [Match]
+  Name=enp0s2 
+  [Network]
+  DHCP=yes
+  ---------------- END OF FILE = 20-wired.network-------------------------------------------
+   ***NOTE: got what to put in for name from running cmd ip link
+
+   systemctl enable systemd-networkd --now 
+   systemctl restart systemd-networkd 
+
+[END PROBLEM 1#]  
+
+
+[08/14/2024 PROBLEM #2]
+
+Today we are booting Arch.iso to flash  drive 
+commands learned
+
+	 ** lsblk ** 		  - list block devices i think 
+         ** cat /proc/devices **  - list character && block devices 
+					++  INTERSETING THINGS ++
+					  [ sd ] -> on modern kernel denotes block devices like flash drives [SNCI#] = 128 - 135 && 65 - 71 && 8 
+					  [ nvme ] -> nvme && nvme-generic 239 / 240 numbers SNCI code 
+					  [ virtblk ] -> virtual block maybe ? [SNCI# 253]
+
+         ** dd if=/dev/zero of=testfile bs=1M count=100 conv=fdatasync status=progress ** - Bench Marks current flash's drive's speed 
+		      --->  OUTPUT 
+ 			"<wallstonecraft /media/wallstonecraft/5F57-6A29>$ dd if=/dev/zero of=testfile bs=1M count=100 conv=fdatasync status=progress
+ 				100+0 records in 
+				100+0 records out 
+				104857600 bytes (105 MB, 100 MiB) copied, 3.17286 s, 33.0 MB/s
+
+        **  udisksctl info -b /dev/sda ** -get more information attached on usb drives like file system types 
+					 ++ INTERSETING THINGS ++
+				        [ iso99660 ] - CD file like systems that are read only ISO images are often this file type
+  						--ext4 | LINUX SYSTEM 
+ 						--FAT32 | USB drives && EFI partitions
+ 						--NTFS | WINDOWS 
+ 						--ISO9660 | CD/DVD, ISO images
+
+

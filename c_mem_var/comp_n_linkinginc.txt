@@ -1,0 +1,15 @@
+
+gcc program.c -o program
+Compiles an object file in memory and outputs and execuable 
+
+
+gcc -c const.c -o const.o
+creates an object file 
+
+outputs a const.o files 
+
+
+gcc const.o -o const 
+
+wil run your program 
+ 

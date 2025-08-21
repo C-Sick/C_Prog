@@ -1,0 +1,34 @@
+#include <stdio.h>
+#define <--- This instructs the C Complier to replace the a specfic term with the value that we assigned it throught out our prograam 
+so in this case i will replace 
+TARGET AGE with 88  everywhere  TARGET_AGE 88
+
+ 
+int year1, year2; <--- this is informs the compiler that there are two varaiables and both of them hold an integet 
+
+
+int calcYear(int year1); <--- this line is a function prototype it tells the c compiler the name and arguments of the functions contained in the program
+
+int main(void)
+    {
+        //Ask the use for the birth year
+        printf("What year was the subject born? ");
+        printf("Enter as a 4 digit year (YYYY): ");
+        scanf(" %d", &year1);
+
+        // Calculate the future year and display it
+        year2 = calcYear(year1);
+
+        printf("Someone born in %d will be %d in %d.",
+                 year1, TARGET_AGE, year2);
+
+        return 0;
+    }
+
+/* The function to get the future yeary */
+int calcYear(int year1)
+    {
+        return(year1+TARGET_AGE);
+    }
+
+

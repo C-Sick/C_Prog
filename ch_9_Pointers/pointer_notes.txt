@@ -1,0 +1,89 @@
+		POINTERS IN C 
+
+When we delcare a variable in C the compilers " sets aside a meomry loacation with a uniquw address to store the variable"
+though this location address is absracted from me. When our program uses the varaibale name, it automatically acceess the the memory location in question.
+
+In the diagream below we have declared a varaibale called ??<rate??> and intialized it ??<100??> 
+
+
+     ____________________________________________________________________________
+    |	1001	|	1002	|     1003	|     1004	|    1005	|
+    |___________|________?______|_______________|_______________|____100________|
+
+                         ^                                            ^
+ 			 |                                            |
+ 			p_rate                                      rate
+
+
+
+
+  		The compiler sets aside storage addres **[1005]**  for the variable rate intialized to 100 
+                Then we declare another addres to hold the the ADDRESS of the variable rate 
+           	by giving it a name   ??<p_rate??> 
+ 		As you can see first p_rate is unintialized but  storage has been alloacted for p_rate 
+		But its VALUE is UNDETERMINED. 
+
+
+
+    
+
+       The next step is to store the address of the variable rate 
+
+     ____________________________________________________________________________
+    |	1001	|	1002	|     1003	|     1004	|    1005	|
+    |___________|____[_1005_]___|_______________|_______________|____100________|   
+                                                                                   
+                         ^                                            ^
+         		 |                                            |
+         		p_rate                                      rate
+                                                                                  
+               
+       Because p_rate now contains the memory address of the variable rate then we say that p_rate is a pointer to rate  
+     
+               p_rate points to rate 
+ 
+					    THE FORM OF POINTER DECLARATION
+			=====================================================================
+   p_rate = &rate 
+           
+	    ^
+	    |
+
+             This ***&*** amperstand symbol connects or intializes the pointer p_rate to rate.
+             You can Have uninitalized pointers but this is not safe 
+              
+              *** It assigns the the address of rate to p_rate *** 
+
+
+    typename *ptrname;
+             
+             ^
+ 	     |
+             The (*) is the indirection operator and in the context it indicates that ??< ptrname??> is a pointer to type
+ 	     ??<typename??> 
+
+	
+     ____________________________________________________________________________
+    |	1001	|	1002	|     1003	|     1004	|    1005	|
+    |___________|____[_1005_]___|_______________|_______________|____100________|   
+                         
+			 ^                                           ^       ^
+			 |                                           |       |        
+                  *** p_rate***                                ??<rate??>   *p_rate
+
+
+                         In C Programing Accesing a  variable with the name in this [rate] is called ***DIRECT_ACCESS***
+
+                                           and Accessing a variable via pointer [*p_rate] is called ***INDIRECT_ACCESS***
+
+   In this case both ??<*p_rate??> and <rate?? point to 100 value 
+    and i gues  
+
+
+   /* Pointers can be like filesystems a folder holinf the contents etc but pointers deal with memory unlike filesystems
+
+So the ***pointer.c*** 
+In eight or nine we decalare a pointer but we declare a pointer to the typename...type of the variable suchs as char, int, double etc. I thought at somet point point we would declare pointer to Variable itself but we dont thats interseting 
+
+
+

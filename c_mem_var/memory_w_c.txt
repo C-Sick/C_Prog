@@ -1,0 +1,48 @@
+Understanding your computer's memory
+
+Each computer has a certain amount of RAM installed. 
+The RAM is volatile memory, menaing the computer doesnt remmeber the stuff in RAM long term. GB 
+1GB, 2GB 4GB and 8GB 
+1GB = 1024 megabytes. 
+1MB= 1024 kilobytes 
+
+
+_Data_              | _ Bytes Required to store_
+---------------------------------------------------
+the letter x        |    1                        |
+the num: 500        |    2                        +
+the num: 241.105    |    4                        |
+1 typewritten pg    |    3000                     +
+---------------------------------------------------
+
+C Compliers usually looks at the first 31 characers of the name of a variagble 
+
+Various different types of DATA in C require varying memory storage requirments
+small integer require less memory to store
+for example 100, 9, -80, all take less memory to store than 0.000000000084000
+large intergers or floating point variables
+
+C Numberic DATA TYPES 
+==================================================================+
+VARIABLE_TYPE   |  KEYWORD   |  BYTES REQUIRED  |  RANGE          |
+==================================================================+
+Character       |  CHAR      |	     1          |  -128 to -127   |
+-------------------------------------------------------------------
+Short Integer   |  SHORT     |       2          | -32767 to 32767 |
+-------------------------------------------------------------------
+Integer         |  Int       |       4          |-2,147,483,647   |
+                |            |                  | TO 2,147,438,647|
+-------------------------------------------------------------------
+Long Integer    |  LONG      |       4          | "SAME AS ABOVE  |
+-------------------------------------------------------------------
+   Long Long   | LONG LONG   |       8          | -9.223 x 10^18  |   
+    Integer    |             |                  | to 9.223 x 10^18|
+-------------------------------------------------------------------
+Unsigned Char  | Unsigned char|      1          | 0 to 255        |
+-------------------------------------------------------------------
+Unsigned short | Unsigned shor |     2          |  0 to 65535     |   
+    Int        |               |                |                 |
+-------------------------------------------------------------------
+SEE PG 62 of 697 TABLE 3.2 Bradley Jones
+
+

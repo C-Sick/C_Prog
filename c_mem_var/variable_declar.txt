@@ -1,0 +1,146 @@
+You must decklare a variable in C 
+
+typename varname;
+
+typename 
+
+we can declare mulitple variables of the same type on one line by separating the varaible names with commas
+
+int count, number, start;  /* three integer variable */
+
+float percent, total;     /* two float variable */
+
+ The __typedef___ Keyword
+
+the typedef keyword is used to create new name for exiting data for ??? for exmaple 
+  
+typedef int integer;
+
+creates --> interger as ___synonym__ for int. You then can use integer to define variable of type int, as in this example:
+
+integer count,
+
+
++++++ NOTE +++++
+----> typedef DOES NNOT CREATE A NEW DATA TYPELL IT ENABLES YOU TO USE A DIFFERENT NAME FOR  ONLY A PREDEFINED DATA TYPE.
+
+ INITIALIZING VARIABLES 
+=========================
+
+when we decalre a variables we are telling compiler to set aside storage space for it, but we do not tell it the value of what is being stored....the value of the varaible.  BUt we should always initialize it to a known value. which is telling it what is to be stored in it.
+
+ int count; //set aside storage space for count 
+ ----> count = o ;
+
+
+               +++++++++ ALERT +++++++++++++++
+
+
+   the " = " sign in alegebra does not mean the same thing in C
+
+
+  IN C the    " = " means in the example  x = 12  means assign the value 12 to the variable x " 
+
+ int count = 0;
+ double percent = 0.01, taxrate =  28.5.
+
+  In the ex above the first line declaraes the varaible int and intitizalizees it with count 
+ The second line declares two variables double one intializes it with 0.01 percent and he tax rate is 28.5 
+
+                 +++++++++ END OF ALERT ++++++++++++
+
+   CONSTANTS 
+==================
+
+A consant is a date storage location used by your program.
+A varaible stored in contsant cant be chnaged during program execution 
+
+C has twy types of varaibles
+
+Literal Consants 
+Symbolics Constants 
+
+
+int count = 20;
+float tax_rate = 0.28;
+
+so here the varaibale int has value 20 and the variable tax rate is the type of variable called float and its value is 0.28
+
+0.28  
+
+In there are literal consants and Symbolic Constant
+ 
+A literal Constant is a valye that is typed directly into he source code wherever it is needed .
+
+a literl constant written with a decimal point is a floating point constant and is receognized by the C compiler as a double preceision numebeer. 
+
+Floating point constant can be writen as:
+123.456
+0.019
+100.
+
+However
+100.00 in genral is written with decimal point but is still an interger constant becaouse it has no fractional parts 
+without the decimla pooin its is treated as intergern constant.
+
+
+A CONSTANT starting with 0 is considered an octal integer (the base-8 number system). Octal constant can contain the digits 0 throught 7 and a leading minus or plus sign. 
+
+A constant starting twith 0x and 0X is interpreted as a hexidecimal constatn (the base-16 number system). Hexadecimal constants can cosain the digits 0 through 9, the letter A through F, and a leading minus or plus sign. 
+
+
+ Symbolic Constants
+=====================
+
+A symbolic constant is defing a constant once and using it everywhere throut out the code 
+advantage is its modular 
+you have to define it once n can be used everywhere 
+
+n when u edit it you fine instances of it n replace it 
+
+ex: area of circle = 3.14159 * (radius) * (radius)
+
+or we could have defined 3.14159 as a symbolic variable like this 
+
+#define PI 3.14159
+ area of circle = PI * (radius) * (radius)
+
+
+you can define symbolic constants in two ways  
+
+----> #define and the keyword: const 
+
+#define CONSTANTNAME literal 
+
+this creates a CONSTANT named CONSTANTNAME with the value of LITERAL. 
+LIteral reprernsets a literal constant 
+
+
+				THE SECOND METHOD
+			=================================
+
+is to define the constant with the keyword  **const** 
+
+const is a modifier than cen be applied to any variable declaration. 
+
+A VARAIBLE DECLARED TO be a  **const**, cant be modified when the program is executed. A value is initialized at the time of declaration and is then prohibited from being changed. Heare are some examples:
+
+----> const int count = 100;
+      const float pi = 3.14159;
+      const long debt = 12000000, float tax_rate = 0.21;
+
+const affects all varaiables on the declaration line. debt and tax_rate
+In the last line debt was declare as **long**  and the tax rate was declared as a **float**
+
+If your proram tried to modify a consta variable, the compier generates an eerror message. The followoing code wud generate an error. 
+
+ ----> const int count = 100;
+       count = 200;  /* Does not compile! Cannot reassign or alter */
+                     /* the value of a constant. */
+
+The differnces have to do with pointers and variable scope. 
+
+POINTERS AND VARAIABLE SCOPE ARE TWO IMPORTANT AsPects of C Programming . 
+We learn in LESSON LINE 9 "UNDERSTANDING POINTERS" AND LESSON 12
+
+

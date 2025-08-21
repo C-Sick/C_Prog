@@ -1,0 +1,51 @@
+A char is 1 byte
+A int is 4 byte
+A short is 2 bytes
+a long is 4 bytes 
+a long long is 8 bytes
+
+an unsigned char is 1 byte [what is unsigned char]
+an unsigned int is 4 bye 
+an unsigned short is 2 bytes [what is unsigned is short?]
+an unsigned long is  4 bytes 
+an unsigned long long is 8 bytes 
+
+a float is 4 bytes 
+
+a double is 8 bytes 
+
+a long double is 12 bytes 
+
+
+
++++++BUT HERE IS THE GENERAL PATTERN YOU CAN COUNT ON +++++++
+
+
+
+	1. size of [__ char__] is 1 byte
+                    
+
+	            |
+		    |
+		   \ /
+                    .
+
+	2. size of [__short__] =< [__int___]
+                    
+                    |
+	            |
+                   \ /
+                    .
+
+        2.5 size of [__int__] =< [__long__]
+          
+	3. size of [__unsigned__] = size of  [__int__]
+                   
+                    |
+ 		    |
+		   \ /
+		    .
+	
+ 	4. size of a [__float__] =< [__ double_]
+
+

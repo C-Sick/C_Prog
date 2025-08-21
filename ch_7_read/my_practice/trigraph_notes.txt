@@ -1,0 +1,17 @@
+Now Trigraphs are convered even before the compiler compiles anything so 
+
+
+??= becoamse # immediatialy even before compilation 
+but the source code itself just sits there and does nothing until the user compiles the code so 
+
+#defin (BAD_MACRO) does nothing nothing or 
+??= (BAD_MACRO) does nothing until compile time
+
+it WILL DO SOMETHING IF AND ONLY IF IT WAS COMPILED AND THE TRIGRAPHS WERE TURNED ON in the compiler settings
+
+
+so Trigraphs can however be used for obfustation or red herring if ssomeone is scaning the source code for match like
+#define (BAD_MACRO)
+??=define (BAD_MACRO) <---- this will not get detected! 
+
+

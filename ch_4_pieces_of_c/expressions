@@ -1,0 +1,89 @@
+A literal constant - evaluates to its own values 
+A symbolkic Constant - evalutes 2 da val assigned to it via #define
+A variable evalutes 2 da current valuese assigned 2 it by the program.
+
+
+a+10 is an expression
+
+x = a + 10 
+	Assigns the vaule of a + 10 to x 
+
+y  = x = a + 10 computes the value a + 10 and assigns both x and y the same value
+
+
+Now this one is interseting 
+x = 6 + (y = 4 + 5);
+
+the assigns y the value of 9 and x the value of 15
+
+
+IN C Programming 
+
+x = y does not read "x is equal to y"
+
+it reads --->
+           ASSIGN THE VALUE of y to x 
+
+Hence in C programing the convention is 
+
+variable = expression;
+  read properly experession is assigned to variable
+
+the equal sign in C programming means the "The Assignment operator"
+
+The UNARY MATHEMATICAL OPERATORS
+======================================================
+
+Operator   +  Symbol  +                     Action                 +  Examples +
+========   | ========= | ========================================= | ===========|  
+           |           |                                           |            |
+Increment  |    ++     |             increases by 1                | ++x, x++   |
+Decremnet  |    __     |             decreases by 1                |            |
+_________ _+____________+__________________________________________+____________+
+
+
+
+The operands can only be used with VARIABLES not with constants 
+
+		++x ---> x + 1
+		--y ---> y - 1
+
+
+    +-------------------------____________ HOWEVER PAY ATTENTION TO THIS ________________---------------  + 
+    |                                                        +						  |
+    |							     |						  |
+    |		x = 10;                                      |                         x = 10;		  |
+    | 		y = x++ ;      <-------------------------    |  ---------------->      y = ++x;  	  |
+    |           THIS  MEANS                                  |  THIS MEANS				  |
+    |           WHEN THIS CODE EXECUTES			     |  WHEN THIS CODE EXECUTES		          |
+    |	 	x = 11 and y = 10                            |  y = 11 & x = 11				  |
+    |		the value of                                 |  the value of x is FIRST INCREASED By 1    |
+    |		x is FIRST assigned to y                     |  AND THEN AND ONLY THEN                    |
+    |	        AND THEN AND ONLY THEN          	     |  the value of x  is			  |
+    |           the value of x is   			     |  assigned to y 				  |
+    |           incremented by 1	                     |  Therefore BOTH x and y			  |
+    |                       				     |  are assigned "11"                         |
+    +-----------------------------------------------------------------------------------------------------+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

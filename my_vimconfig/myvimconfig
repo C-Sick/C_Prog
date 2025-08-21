@@ -1,0 +1,11 @@
+ go to .vim/templates/py.tpl
+
+MAKE a file at the extention .vim/templates
+from bash script 
+
+add this to .vimrc setting 
+
+autocmd BufNewFile * silent! 0r ~/.vim/templates%:e.tpl
+
+%:e stands for extension of the current file 
+
